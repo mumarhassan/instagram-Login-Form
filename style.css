@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    font-family: Arial;
+}
+.container {
+    width: 350px;
+    height: 350px;
+}
+
+h2 {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 60px;
+    font-family: cursive;
+    
+}
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    outline: none;
+    font-size: 13px;
+    background-color: rgba(45, 40, 40, 0.422);
+    color: white;
+
+}
+
+button {
+    width: 100%;
+    padding: 9px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    border-radius: 8px;
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+p {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: 600;
+
+}
+p:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+input:hover {
+        border: 2px solid white;
+}
+
+.sign-up {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.img {
+    margin-right: 10px;
+    align-items: center
+}
+
+.facebook {
+    color: rgb(21, 21, 210);
+    font-size: 14px;
+    text-align: center;
+
+}
+
+#sign {
+
+    font-size: 15px;
+    margin-left: 5px;
+}
